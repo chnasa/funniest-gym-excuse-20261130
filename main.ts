@@ -1,3 +1,5 @@
+// R3 (2026-12-01): new one-line entry, 53 characters — shorter and sharper
+// than the R2 rendang line (120 chars); payoff lands on the last word.
 // The Funniest Gym Excuse — make.fun bounty entry (program/v1).
 // The kit's RULES.txt defines the deliverable: the program writes one text
 // to /output/entry.txt, and the judge compares entries two at a time.
@@ -6,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "I drove to the gym, circled the lot twice, then remembered the leftover rendang in my fridge and went home to finish it.";
+  "My gym bag's still packed from Monday. It's Thursday.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
